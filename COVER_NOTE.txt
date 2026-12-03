@@ -1,0 +1,24 @@
+Subject: Resubmission: Product Review Tagging Project (Executable Version Included)
+
+Dear NewtonAI Team,
+
+Thank you for your feedback on my project submission.
+
+As requested, I have prepared a complete, executable version of my Product Review Tagging project. The new submission package includes:
+- Full source code (.py scripts and .ipynb notebook)
+- A rule-based tagging pipeline implemented in tagger.py
+- Evaluation script (evaluate.py) computing precision, recall, and F1
+- Sample dataset (input reviews and gold labels) for reproducibility
+- README_for_resubmission.md with full run instructions
+- A demo script (run_demo.py) to execute the entire pipeline end-to-end
+
+You can run the demo using:
+    pip install -r requirements.txt
+    python run_demo.py
+
+This will generate the predicted tags, merge them with gold labels, and print the precision, recall, and F1 scores for validation.
+
+Thank you for allowing me to resubmit — I look forward to your evaluation.
+
+Best regards,
+Ahad Khan

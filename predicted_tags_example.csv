@@ -1,0 +1,11 @@
+id,review,predicted_tags
+1,"Battery life is excellent, lasts two days on a single charge.",battery
+2,Screen has dead pixels and the brightness is low.,screen
+3,Fast performance but the price is too high for features.,"performance,price"
+4,Delivery was late and the box was damaged.,delivery
+5,Customer service refused to refund; very bad support.,service
+6,"Beautiful design and color, looks premium.",appearance
+7,"Slow and laggy interface, performance issues persist.",performance
+8,Great value for money — recommend to friends.,"price,recommend"
+9,"Poor build quality, screen cracked within a week.","quality,screen"
+10,Charging is slow and battery drains quickly.,"battery,performance"
